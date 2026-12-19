@@ -15,6 +15,10 @@
 - <img width="523" height="325" alt="image" src="https://github.com/user-attachments/assets/3a49d9fc-3592-4b0a-8eff-ae770ac2ece6" />
 - <img width="513" height="312" alt="image" src="https://github.com/user-attachments/assets/a8629fdd-8c5a-41ef-882d-a3cad0b6b2c8" />
 
+-Also added a spring on the front tire that can ask as a suspension.<img width="263" height="151" alt="Screenshot 2026-12-17 155418" src="https://github.com/user-attachments/assets/6f554615-8173-46de-ab7d-710cf4ef10a7" />
+<img width="188" height="309" alt="Screenshot 2026-12-17 155428" src="https://github.com/user-attachments/assets/00dbcbe3-669a-4f32-acc9-18c6128198ce" />
+
+
 I did use Ai for researching some topic only.
 
 
