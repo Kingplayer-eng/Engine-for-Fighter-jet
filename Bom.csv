@@ -1,14 +1,11 @@
-
-
-
-
 Component,Description,Value,Qty,URL,Total
-RS-775 DC Motor,12V 150W high-speed drive motor,12V 150W,1, https://www.indiamart.com/proddetail/dc-motor-rs-775-26759056230.html
-A3144 Hall-Effect Sensor,Main shaft RPM speed sensor,Unipolar Hall Switch,1, https://quartzcomponents.com/products/a3144-hall-effect-sensor
-MAX6675 + K-Type Thermocouple,Exhaust and combustion temperature sensor,0-1024C SPI Module,1,https://quartzcomponents.com/products/a3144-hall-effect-sensor
-2-Layer Custom PCB,FR-4 flight controller PCB fabrication (5 pcs min order),1.6mm FR-4,1,https://jlcpcb.com
-3D Printed Airframe (CAD),FDM PLA 3D-printed fighter jet prototype,PLA Filament,1,https://robu.in/product/3d-printing-service1/
+RS-775 DC Motor,12V 150W high-speed drive motor,12V 150W,1,https://www.indiamart.com/proddetail/dc-motor-rs-775-26759056230.html,
+A3144 Hall-Effect Sensor,Main shaft RPM speed sensor,Unipolar Hall Switch,1,https://quartzcomponents.com/products/a3144-hall-effect-sensor,
+MAX6675 + K-Type Thermocouple,Exhaust and combustion temperature sensor,0-1024C SPI Module,1,https://quartzcomponents.com/products/a3144-hall-effect-sensor,
+2-Layer Custom PCB,FR-4 flight controller PCB fabrication (5 pcs min order),1.6mm FR-4,1,https://jlcpcb.com,
+3D Printed Airframe (CAD),FDM PLA 3D-printed fighter jet prototype,PLA Filament,1,https://robu.in/product/3d-printing-service1/ ,
 Total Estimated Cost,,,,, $38.00
+
 
 
 
