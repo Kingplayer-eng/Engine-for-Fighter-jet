@@ -1,9 +1,9 @@
-Component,Description,Value,Qty,URL
+Component,Description,Value,Qty,URL,Total
 775 Brushless DC Motor , (12V 150W) working motor to run and generate enegry, $1.62, 1 piece , https://www.indiamart.com/proddetail/dc-motor-rs-775-26759056230.html
 A3144  , Hall-Effect Sensor rpm checker , $0.087, 1 piece , https://quartzcomponents.com/products/a3144-hall-effect-sensor
 MAX6675 + K-Type Thermocouple, for temp check , $2.54 , 1 peice , https://robu.in/product/max6675-module-k-type-thermocouple-sensor-measure-1024-degrees-temperature/
 2 layer Pcb , Pcb , $8.75 , 1 piece ,  https://jlcpcb.com/
 Cad , Prototype , $25 , 1 piece , https://robu.in/product/3d-printing-service1/
+----,---------,----------,---------,----------,,$38.997
 
 
-total cost------ $38.997
